@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interior 3D — Living Room Configurator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+
+    <header id="topbar">
+      <h1>Living Room <span>3D Configurator</span></h1>
+      <p>Klik objek di scene atau pilih lewat panel, lalu ganti materialnya.</p>
+    </header>
+
+    <aside id="panel">
+      <h2>Pilih Objek</h2>
+      <div id="object-tabs">
+        <button class="tab active" data-target="kabinet">🗄️ Kabinet</button>
+        <button class="tab" data-target="meja">🪑 Meja</button>
+        <button class="tab" data-target="kursi">💺 Kursi</button>
+      </div>
+
+      <h2>Pilih Material</h2>
+      <div id="swatches"></div>
+
+      <div id="info">
+        <div class="row"><span>Objek:</span><strong id="info-object">Kabinet</strong></div>
+        <div class="row"><span>Material:</span><strong id="info-material">—</strong></div>
+      </div>
+
+      <button id="reset-btn">↺ Reset Semua Material</button>
+    </aside>
+
+    <footer id="hint">
+      🖱️ Drag: putar kamera &nbsp;·&nbsp; Scroll: zoom &nbsp;·&nbsp; Klik kanan + drag: geser
+    </footer>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
